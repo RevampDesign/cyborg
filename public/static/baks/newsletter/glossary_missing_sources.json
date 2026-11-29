@@ -518,7 +518,8 @@
       "creative_work_type": "Book",
       "author": [
         24
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -536,7 +537,8 @@
       "creative_work_type": "Book",
       "author": [
         25
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -554,7 +556,8 @@
       "creative_work_type": "Book",
       "author": [
         26
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -573,7 +576,8 @@
       "author": [
         27,
         28
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -591,7 +595,8 @@
       "creative_work_type": "Book",
       "author": [
         29
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -609,7 +614,8 @@
       "creative_work_type": "Article",
       "author": [
         30
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -627,7 +633,8 @@
       "creative_work_type": "Article",
       "author": [
         30
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -645,7 +652,8 @@
       "creative_work_type": "Book",
       "author": [
         31
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -663,7 +671,8 @@
       "creative_work_type": "Book",
       "author": [
         32
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -681,7 +690,8 @@
       "creative_work_type": "Book",
       "author": [
         33
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -699,7 +709,8 @@
       "creative_work_type": "Book",
       "author": [
         34
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -717,7 +728,8 @@
       "creative_work_type": "ScholarlyArticle",
       "author": [
         35
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -735,7 +747,8 @@
       "creative_work_type": "Book",
       "author": [
         36
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -753,7 +766,8 @@
       "creative_work_type": "Article",
       "author": [
         30
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -772,7 +786,8 @@
       "author": [
         30,
         37
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -790,7 +805,8 @@
       "creative_work_type": "Article",
       "author": [
         30
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -808,7 +824,8 @@
       "creative_work_type": "ScholarlyArticle",
       "author": [
         38
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -826,7 +843,8 @@
       "creative_work_type": "Book",
       "author": [
         39
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -844,7 +862,8 @@
       "creative_work_type": "Book",
       "author": [
         40
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -863,7 +882,8 @@
       "author": [
         41,
         42
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -881,7 +901,8 @@
       "creative_work_type": "Book",
       "author": [
         43
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -899,7 +920,8 @@
       "creative_work_type": "Book",
       "author": [
         44
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -917,7 +939,8 @@
       "creative_work_type": "Book",
       "author": [
         45
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -935,7 +958,8 @@
       "creative_work_type": "Book",
       "author": [
         46
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -953,7 +977,8 @@
       "creative_work_type": "Book",
       "author": [
         47
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -971,7 +996,8 @@
       "creative_work_type": "Book",
       "author": [
         48
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -989,7 +1015,8 @@
       "creative_work_type": "Book",
       "author": [
         49
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1007,7 +1034,8 @@
       "creative_work_type": "Book",
       "author": [
         50
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1025,7 +1053,8 @@
       "creative_work_type": "Book",
       "author": [
         51
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1043,7 +1072,8 @@
       "creative_work_type": "Book",
       "author": [
         52
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1062,7 +1092,8 @@
       "author": [
         53,
         54
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1080,7 +1111,8 @@
       "creative_work_type": "Book",
       "author": [
         55
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1098,7 +1130,8 @@
       "creative_work_type": "Book",
       "author": [
         56
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1116,7 +1149,8 @@
       "creative_work_type": "Book",
       "author": [
         57
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1134,7 +1168,8 @@
       "creative_work_type": "Book",
       "author": [
         58
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1152,7 +1187,8 @@
       "creative_work_type": "ScholarlyArticle",
       "author": [
         59
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1168,7 +1204,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "Book",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1184,7 +1221,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "Book",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1202,7 +1240,8 @@
       "creative_work_type": "Book",
       "author": [
         60
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1221,7 +1260,8 @@
       "author": [
         61,
         62
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1237,7 +1277,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1255,7 +1296,8 @@
       "creative_work_type": "Book",
       "author": [
         63
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1273,7 +1315,8 @@
       "creative_work_type": "WebSite",
       "author": [
         64
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1291,7 +1334,8 @@
       "creative_work_type": "PodcastSeries",
       "author": [
         64
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1304,12 +1348,13 @@
       "copyright_year": 2024,
       "url": "https://www.anthropic.com/research/claude-character",
       "publisher": 9,
-      "date_published": "2024-06-08T00:00:00Z",
+      "date_published": "2024-06-08",
       "date_modified": null,
       "creative_work_type": "WebSite",
       "author": [
         65
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1322,12 +1367,13 @@
       "copyright_year": 2023,
       "url": "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
       "publisher": 9,
-      "date_published": "2023-07-18T00:00:00Z",
+      "date_published": "2023-07-18",
       "date_modified": null,
       "creative_work_type": "WebSite",
       "author": [
         65
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1340,12 +1386,13 @@
       "copyright_year": 2025,
       "url": "https://www.anthropic.com/news/how-people-use-claude-for-support-advice-and-companionship",
       "publisher": 9,
-      "date_published": "2025-06-27T00:00:00Z",
+      "date_published": "2025-06-27",
       "date_modified": null,
       "creative_work_type": "WebSite",
       "author": [
         65
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1358,12 +1405,13 @@
       "copyright_year": 2025,
       "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
       "publisher": null,
-      "date_published": "2025-03-19T00:00:00Z",
+      "date_published": "2025-03-19",
       "date_modified": null,
       "creative_work_type": "WebSite",
       "author": [
         66
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1376,10 +1424,11 @@
       "copyright_year": 2017,
       "url": "https://www.media.mit.edu/publications/full-gender-shades-thesis-17/",
       "publisher": 10,
-      "date_published": "2017-08-10T00:00:00Z",
+      "date_published": "2017-08-10",
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1392,10 +1441,11 @@
       "copyright_year": 2018,
       "url": "https://www.media.mit.edu/articles/when-the-robot/",
       "publisher": 10,
-      "date_published": "2018-06-21T00:00:00Z",
+      "date_published": "2018-06-21",
       "date_modified": null,
       "creative_work_type": "Article",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1408,10 +1458,11 @@
       "copyright_year": 2024,
       "url": "https://hai.stanford.edu/news/covert-racism-ai-how-language-models-are-reinforcing-outdated-stereotypes",
       "publisher": 11,
-      "date_published": "2024-09-03T00:00:00Z",
+      "date_published": "2024-09-03",
       "date_modified": null,
       "creative_work_type": "Article",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1429,7 +1480,8 @@
       "creative_work_type": "ScholarlyArticle",
       "author": [
         67
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1442,10 +1494,11 @@
       "copyright_year": 2021,
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8733249/",
       "publisher": null,
-      "date_published": "2021-12-23T00:00:00Z",
+      "date_published": "2021-12-23",
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1458,13 +1511,14 @@
       "copyright_year": 2024,
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10830778/",
       "publisher": null,
-      "date_published": "2024-01-18T00:00:00Z",
+      "date_published": "2024-01-18",
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
       "author": [
         68,
         69
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1480,7 +1534,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1493,10 +1548,11 @@
       "copyright_year": 2007,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2072932/",
       "publisher": null,
-      "date_published": "2007-11-09T00:00:00Z",
+      "date_published": "2007-11-09",
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1509,10 +1565,11 @@
       "copyright_year": 2023,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9850150/",
       "publisher": null,
-      "date_published": "2023-01-05T00:00:00Z",
+      "date_published": "2023-01-05",
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1528,7 +1585,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "Book",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1541,10 +1599,11 @@
       "copyright_year": 2024,
       "url": "https://www.audible.com/pd/Serial-Killers-Real-and-Imagined-Audiobook/B0CZB8Q7VL",
       "publisher": null,
-      "date_published": "2024-07-11T00:00:00Z",
+      "date_published": "2024-07-11",
       "date_modified": null,
       "creative_work_type": "Book",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1557,12 +1616,13 @@
       "copyright_year": 2018,
       "url": "https://www.amazon.com/When-Daniel-H-Pink/dp/1782119884",
       "publisher": null,
-      "date_published": "2018-01-09T00:00:00Z",
+      "date_published": "2018-01-09",
       "date_modified": null,
       "creative_work_type": "Book",
       "author": [
         31
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -1578,7 +1638,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "WebSite",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1594,7 +1655,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "Article",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1607,10 +1669,11 @@
       "copyright_year": 2004,
       "url": "",
       "publisher": null,
-      "date_published": "2004-07-07T00:00:00Z",
+      "date_published": "2004-07-07",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1623,10 +1686,11 @@
       "copyright_year": 2017,
       "url": "",
       "publisher": null,
-      "date_published": "2017-07-14T00:00:00Z",
+      "date_published": "2017-07-14",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1639,10 +1703,11 @@
       "copyright_year": 2001,
       "url": "",
       "publisher": null,
-      "date_published": "2001-12-10T00:00:00Z",
+      "date_published": "2001-12-10",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1655,10 +1720,11 @@
       "copyright_year": 2004,
       "url": "",
       "publisher": null,
-      "date_published": "2004-10-15T00:00:00Z",
+      "date_published": "2004-10-15",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1671,10 +1737,11 @@
       "copyright_year": 2024,
       "url": "",
       "publisher": null,
-      "date_published": "2024-05-24T00:00:00Z",
+      "date_published": "2024-05-24",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1687,10 +1754,11 @@
       "copyright_year": 2000,
       "url": "",
       "publisher": null,
-      "date_published": "2000-12-22T00:00:00Z",
+      "date_published": "2000-12-22",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1703,10 +1771,11 @@
       "copyright_year": 2000,
       "url": "",
       "publisher": null,
-      "date_published": "2000-12-15T00:00:00Z",
+      "date_published": "2000-12-15",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1719,10 +1788,11 @@
       "copyright_year": 1927,
       "url": "",
       "publisher": null,
-      "date_published": "1927-01-10T00:00:00Z",
+      "date_published": "1927-01-10",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1735,10 +1805,11 @@
       "copyright_year": 2024,
       "url": "",
       "publisher": null,
-      "date_published": "2024-09-13T00:00:00Z",
+      "date_published": "2024-09-13",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1751,10 +1822,11 @@
       "copyright_year": 1999,
       "url": "",
       "publisher": null,
-      "date_published": "1999-12-17T00:00:00Z",
+      "date_published": "1999-12-17",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1767,10 +1839,11 @@
       "copyright_year": 1975,
       "url": "",
       "publisher": null,
-      "date_published": "1975-01-22T00:00:00Z",
+      "date_published": "1975-01-22",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1783,10 +1856,11 @@
       "copyright_year": 1975,
       "url": "",
       "publisher": null,
-      "date_published": "1975-06-20T00:00:00Z",
+      "date_published": "1975-06-20",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1799,10 +1873,11 @@
       "copyright_year": 2013,
       "url": "",
       "publisher": null,
-      "date_published": "2013-10-12T00:00:00Z",
+      "date_published": "2013-10-12",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1815,10 +1890,11 @@
       "copyright_year": 2021,
       "url": "",
       "publisher": null,
-      "date_published": "2021-10-22T00:00:00Z",
+      "date_published": "2021-10-22",
       "date_modified": null,
       "creative_work_type": "Movie",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1834,7 +1910,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1850,7 +1927,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1863,10 +1941,11 @@
       "copyright_year": 2022,
       "url": "",
       "publisher": null,
-      "date_published": "2022-09-21T00:00:00Z",
+      "date_published": "2022-09-21",
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1882,7 +1961,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1895,10 +1975,11 @@
       "copyright_year": 1944,
       "url": "",
       "publisher": null,
-      "date_published": "1944-01-16T00:00:00Z",
+      "date_published": "1944-01-16",
       "date_modified": null,
       "creative_work_type": "RadioSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1911,10 +1992,11 @@
       "copyright_year": 1998,
       "url": "",
       "publisher": null,
-      "date_published": "1998-02-15T00:00:00Z",
+      "date_published": "1998-02-15",
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1927,10 +2009,11 @@
       "copyright_year": 2025,
       "url": "",
       "publisher": null,
-      "date_published": "2025-11-06T00:00:00Z",
+      "date_published": "2025-11-06",
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1943,10 +2026,11 @@
       "copyright_year": 2026,
       "url": "",
       "publisher": null,
-      "date_published": "2026-02-13T00:00:00Z",
+      "date_published": "2026-02-13",
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1959,10 +2043,11 @@
       "copyright_year": 2025,
       "url": "",
       "publisher": null,
-      "date_published": "2025-02-05T00:00:00Z",
+      "date_published": "2025-02-05",
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1975,10 +2060,11 @@
       "copyright_year": 2025,
       "url": "",
       "publisher": null,
-      "date_published": "2025-01-18T00:00:00Z",
+      "date_published": "2025-01-18",
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -1991,10 +2077,11 @@
       "copyright_year": 2024,
       "url": "",
       "publisher": null,
-      "date_published": "2024-11-23T00:00:00Z",
+      "date_published": "2024-11-23",
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -2007,10 +2094,11 @@
       "copyright_year": 2016,
       "url": "",
       "publisher": null,
-      "date_published": "2016-09-02T00:00:00Z",
+      "date_published": "2016-09-02",
       "date_modified": null,
       "creative_work_type": "TVSeries",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -2023,10 +2111,11 @@
       "copyright_year": 2001,
       "url": "",
       "publisher": null,
-      "date_published": "2001-11-15T00:00:00Z",
+      "date_published": "2001-11-15",
       "date_modified": null,
       "creative_work_type": "VideoGame",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -2044,7 +2133,8 @@
       "creative_work_type": "MusicRecording",
       "author": [
         70
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -2062,6 +2152,9 @@
       "creative_work_type": "CreativeWork",
       "author": [
         71
+      ],
+      "translator": [
+        24
       ]
     }
   },
@@ -2077,10 +2170,11 @@
       "publisher": null,
       "date_published": null,
       "date_modified": null,
-      "creative_work_type": "Book",
+      "creative_work_type": "VideoObject",
       "author": [
         72
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -2095,10 +2189,11 @@
       "publisher": null,
       "date_published": null,
       "date_modified": null,
-      "creative_work_type": "Book",
+      "creative_work_type": "VideoObject",
       "author": [
         73
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -2113,10 +2208,11 @@
       "publisher": null,
       "date_published": null,
       "date_modified": null,
-      "creative_work_type": "Book",
+      "creative_work_type": "VideoObject",
       "author": [
         74
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -2131,10 +2227,11 @@
       "publisher": null,
       "date_published": null,
       "date_modified": null,
-      "creative_work_type": "Book",
+      "creative_work_type": "VideoObject",
       "author": [
         75
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -2150,7 +2247,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "WebPage",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -2166,7 +2264,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "WebPage",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -2184,7 +2283,8 @@
       "creative_work_type": "Article",
       "author": [
         76
-      ]
+      ],
+      "translator": []
     }
   },
   {
@@ -2200,7 +2300,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -2216,7 +2317,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   },
   {
@@ -2232,7 +2334,8 @@
       "date_published": null,
       "date_modified": null,
       "creative_work_type": "ScholarlyArticle",
-      "author": []
+      "author": [],
+      "translator": []
     }
   }
 ]
