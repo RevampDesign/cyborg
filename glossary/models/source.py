@@ -39,6 +39,12 @@ class Source(models.Model):
         'glossary.SourceAuthor',
         blank=True,
     )
+    # TODO: Add translator to template schema
+    translator = models.ManyToManyField(
+        'glossary.SourceAuthor',
+        blank=True,
+        related_name='translator'
+    )
     publisher = models.ForeignKey(
         'glossary.SourcePublisher',
         on_delete=models.SET_NULL,
@@ -68,6 +74,7 @@ class Source(models.Model):
         MUSIC_RECORDING = 'MusicRecording', "Music Recording"
         MUSIC_GROUP = 'MusicGroup', "Music Group"
         VIDEOGAME = 'VideoGame', "Video Game"
+        VIDEO_OBJECT = 'VideoObject', "Video Object"
 
     creative_work_type = models.CharField(max_length=50, choices=CreativeWorkType.choices)
 
